@@ -1,0 +1,28 @@
+# IDE files
+.idea/
+*.iml
+build/
+
+# Local configuration
+local.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Log files
+*.log
+
+# Android Studio profiling files
+*.hprof
+
+# Gradle files
+.gradle/
+build/
+gradle-wrapper.properties
+
+# Mac files
+.DS_Store
+
+# Captures
+.cxx/
